@@ -1,0 +1,6 @@
+RestaurantID,RestaurantName,CountryCode,City,Address,Locality,LocalityVerbose,Cuisines,Average_Cost_for_two,Currency,Has_Table_booking,Has_Online_delivery,Is_delivering_now,Switch_to_order_menu,Price_range,Votes,Rating
+99901,Test Restaurant A,1,Bangalore,MG Road,Bangalore Central,Bangalore Central,Biryani,500,Indian Rupees(Rs.),No,Yes,No,No,2,50,4.2
+99902,Test Restaurant B,1,Mumbai,Andheri,Andheri West,Andheri West,Pizza,800,Indian Rupees(Rs.),Yes,Yes,No,No,3,80,4.5
+99903,Test Restaurant C,1,Delhi,Connaught Place,Central Delhi,Central Delhi,Chinese,600,Indian Rupees(Rs.),No,No,No,No,2,40,3.8
+99904,Test Restaurant D,1,Hyderabad,Banjara Hills,Banjara Hills,Banjara Hills,South Indian,400,Indian Rupees(Rs.),Yes,No,No,No,1,30,4.0
+99905,Test Restaurant E,1,Chennai,T Nagar,T Nagar,T Nagar,North Indian,700,Indian Rupees(Rs.),No,Yes,No,No,3,60,4.3

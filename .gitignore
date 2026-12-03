@@ -1,0 +1,20 @@
+
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+
+logs/
+zomato_raw.csv
+data-engineering/zomato_raw.csv
+
+# Visual Studio temporary files
+.vs/
+sql/.vs/
+
+# Generated ETL output files
+data-engineering/country_raw.csv
+data-engineering/country_cleaned.csv
+data-engineering/zomato_cleaned.csv
+
