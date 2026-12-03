@@ -220,3 +220,16 @@ This demonstrates how incremental loading avoids inserting duplicate records whe
 - Monitoring pipeline execution using logging.
 
 
+## Project Screenshots
+
+### 1. ETL Pipeline Execution
+![ETL Execution](images/etl-execution.png)
+
+### 2. SQL Server Database Tables
+![SQL Server Tables](images/sql-server-tables.png)
+
+### 3. Data Quality Validation
+![Data Quality Report](images/data-quality-report.png)
+
+### 4. ETL Architecture
+![ETL Architecture](images/etl-architecture.png)
